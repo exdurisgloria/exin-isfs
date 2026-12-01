@@ -3550,5 +3550,365 @@ const extraQuestions = [
             "Normas ISO mantêm caráter voluntário perante o Estado.",
             "Mapear obrigações externas garante conformidade contínua e reduz riscos legais."
         ]
+    },
+    // 161 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um sensor de temperatura do data center grava continuamente leituras numéricas em um arquivo bruto; um painel converte essas leituras em um gráfico de alerta térmico; e o gerente usa esse gráfico junto à sua experiência de manutenção para decidir trocar o compressor. Esses três elementos representam, respectivamente:",
+        options: [
+            "Informação, dados estruturados e classificação.",
+            "Dados, informação e conhecimento.",
+            "Metadados, disponibilidade e utilidade.",
+            "Dados, conhecimento e gerenciamento da informação."
+        ],
+        answer: 1,
+        explanations: [
+            "Leituras isoladas ainda são dados brutos.",
+            "Fatos brutos viram informação com contexto e conhecimento com experiência.",
+            "Os termos misturam atributos técnicos com estágios informacionais.",
+            "O gráfico contextualizado é informação, não conhecimento."
+        ]
+    },
+    // 162 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um atacante envia um e-mail falso se passando pelo diretor financeiro para autorizar uma transferência. A mensagem chega intacta, sem qualquer alteração durante o transporte na rede, e apenas o destinatário previsto consegue lê-la. Sob o Hexagrama Parkeriano, qual atributo foi primariamente violado?",
+        options: [
+            "Integridade.",
+            "Confidencialidade.",
+            "Autenticidade.",
+            "Posse ou controle."
+        ],
+        answer: 2,
+        explanations: [
+            "O conteúdo não foi modificado em trânsito.",
+            "Apenas o destinatário autorizado leu a mensagem.",
+            "A falsificação da identidade do remetente compromete a autenticidade.",
+            "Não houve perda de custódia física ou lógica de mídia."
+        ]
+    },
+    // 163 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um documento estratégico recebeu corretamente o nível 'Confidencial' pelo proprietário e traz o rótulo visível no cabeçalho, mas um analista o envia pelo aplicativo de mensagens pessoal sem criptografia. Qual etapa do ciclo de classificação falhou na prática?",
+        options: [
+            "A classificação inicial do ativo.",
+            "A designação (rotulagem) visual.",
+            "O cumprimento dos procedimentos de manuseio associados ao rótulo.",
+            "A atribuição de propriedade do ativo."
+        ],
+        answer: 2,
+        explanations: [
+            "O nível de sensibilidade já havia sido definido.",
+            "O rótulo visível estava aplicado ao documento.",
+            "Sem seguir as regras de manuseio, a rotulagem não protege o ativo.",
+            "O proprietário já estava formalmente designado."
+        ]
+    },
+    // 164 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Durante uma auditoria, descobre-se que um banco de dados de clientes teve a rotina de backup interrompida por erro de script e, paralelamente, continuou classificado como 'Público' mesmo após passar a armazenar números de cartões. A responsabilidade primária por corrigir o backup e por atualizar a classificação pertence, respectivamente, a:",
+        options: [
+            "Proprietário do Ativo e Custodiante.",
+            "Custodiante e Proprietário do Ativo.",
+            "Information Security Policy Officer e CISO.",
+            "Auditor Interno e Gestor de Incidentes."
+        ],
+        answer: 1,
+        explanations: [
+            "Os papéis técnico e de negócio estão invertidos.",
+            "O Custodiante executa controles técnicos; o Proprietário define a classificação.",
+            "Ambos atuam em diretrizes corporativas, não na gestão diária do ativo.",
+            "Auditores verificam conformidade sem operar controles."
+        ]
+    },
+    // 165 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um ransomware criptografa todos os arquivos de um servidor interno sem exfiltrá-los. A empresa continua com a posse física do servidor ligado na rede e os arquivos permanecem visíveis no diretório, mas completamente inoperantes para o negócio. Além da disponibilidade, qual atributo do Hexagrama Parkeriano foi diretamente atingido?",
+        options: [
+            "Confidencialidade.",
+            "Posse ou controle.",
+            "Utilidade.",
+            "Não-repúdio."
+        ],
+        answer: 2,
+        explanations: [
+            "Não houve leitura ou vazamento dos dados.",
+            "A organização manteve a custódia física e lógica dos discos.",
+            "Os dados perderam a capacidade prática de serem interpretados e usados.",
+            "Não-repúdio refere-se à comprovação de autoria."
+        ]
+    },
+    // 166 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Um ativo de R$ 400.000,00 possui Fator de Exposição de 50% e ARO de 0,5. Um controle anual de R$ 70.000,00 reduz o risco em 60%. Qual conclusão financeira está tecnicamente correta?",
+        options: [
+            "Viável, pois a SLE de R$ 200.000,00 supera o custo anual do controle.",
+            "Viável, pois a ALE atual de R$ 100.000,00 é maior que R$ 70.000,00.",
+            "Inviável isoladamente, pois a economia anual gerada (R$ 60.000,00) é menor que o custo anual (R$ 70.000,00).",
+            "Inviável, pois o controle elimina totalmente o risco residual."
+        ],
+        answer: 2,
+        explanations: [
+            "Não se compara custo anual com a perda isolada (SLE).",
+            "É preciso aplicar a eficácia (60%) sobre a ALE antes de comparar.",
+            "SLE = 200 mil; ALE = 100 mil; economia de 60% = 60 mil/ano contra custo de 70 mil/ano.",
+            "Restam 40% de risco residual (R$ 40.000,00/ano)."
+        ]
+    },
+    // 167 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Um sistema corporativo bloqueia automaticamente a conta do usuário por 30 minutos após cinco tentativas incorretas de senha, registrando o evento no log. Qual classificação descreve melhor, respectivamente, o bloqueio após o ataque iniciar e o aviso na tela de login informando que acessos indevidos são monitorados?",
+        options: [
+            "Controle corretivo e controle preventivo.",
+            "Controle repressivo e controle dissuasivo.",
+            "Controle detectivo e controle corretivo.",
+            "Controle de transferência e controle compensatório."
+        ],
+        answer: 1,
+        explanations: [
+            "Não há restauração pós-dano nem bloqueio prévio no aviso.",
+            "O bloqueio limita o incidente em curso (repressivo); o aviso desencoraja a tentativa (dissuasivo).",
+            "O bloqueio age ativamente, não apenas gera alerta.",
+            "Não há transferência financeira nem substituição de controle."
+        ]
+    },
+    // 168 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Durante um curto-circuito no nobreak, as faíscas queimam o rack principal e o calor derrete os cabos adjacentes. Para conter as chamas, o sistema predial dispara água que danifica um servidor de backup no andar inferior, gerando atraso contratual e multa de cliente. São estritamente Danos Diretos:",
+        options: [
+            "O rack queimado, os cabos derretidos e o servidor danificado pela água.",
+            "Apenas o rack queimado e os cabos derretidos pelo calor.",
+            "O servidor danificado pela água e a multa contratual.",
+            "Apenas o nobreak onde iniciou o curto-circuito."
+        ],
+        answer: 1,
+        explanations: [
+            "Danos causados pela água de combate ao incêndio são indiretos.",
+            "Fogo e calor geram danos diretos; água de combate e multas são indiretos.",
+            "Ambos são consequências secundárias (danos indiretos).",
+            "Todos os ativos atingidos diretamente pelo fogo/calor são danos diretos."
+        ]
+    },
+    // 169 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Uma loja virtual decide parar de armazenar dados de cartão de crédito em seus próprios servidores, passando a redirecionar o checkout para um gateway de pagamento certificado PCI-DSS. Essa decisão combina primariamente quais efeitos na gestão de riscos?",
+        options: [
+            "Aceitação total do risco com eliminação da responsabilidade legal.",
+            "Evitação do risco de armazenamento local combinada à transferência operacional, mantendo a responsabilização pela escolha do fornecedor.",
+            "Redução exclusiva via controle corretivo sem alterar o escopo de risco.",
+            "Transferência integral da accountability regulatória ao gateway."
+        ],
+        answer: 1,
+        explanations: [
+            "A empresa removeu o dado do seu ambiente, não aceitou o risco.",
+            "Deixar de armazenar evita o risco local; terceirizar transfere a operação sem zerar a governança.",
+            "Não se trata de medida corretiva pós-incidente.",
+            "A responsabilização final perante clientes não se transfere integralmente."
+        ]
+    },
+    // 170 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "A BIA de um sistema crítico define MTPD de 4 horas, RTO de 2 horas e RPO de 30 minutos. Os backups ocorrem a cada 20 minutos, mas em um teste de desastre a restauração levou 3 horas. Qual análise do teste está correta?",
+        options: [
+            "RPO e RTO foram cumpridos, pois 3 horas está abaixo do MTPD.",
+            "RPO foi cumprido, o RTO foi violado, mas a parada ainda permaneceu abaixo do MTPD.",
+            "Apenas o MTPD foi violado, mantendo o RTO dentro da meta.",
+            "Tanto o RPO quanto o MTPD foram violados no exercício."
+        ],
+        answer: 1,
+        explanations: [
+            "Levar 3 horas excede o limite de 2 horas do RTO.",
+            "Backup de 20 min atende ao RPO (30 min); 3h estoura o RTO (2h), mas fica abaixo do MTPD (4h).",
+            "3 horas é inferior ao MTPD de 4 horas.",
+            "O RPO de 30 minutos foi respeitado pelo intervalo de 20 minutos."
+        ]
+    },
+    // 171 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Um analista do Help Desk recebe um relato de lentidão incomum em um banco de dados. Como não tem expertise em SQL, passa o caso ao DBA sênior; este confirma um ataque ativo e aciona o diretor de TI para aprovar o desligamento imediato do portal nacional. Ocorreram, nessa ordem:",
+        options: [
+            "Escalonamento hierárquico seguido de escalonamento funcional.",
+            "Escalonamento funcional seguido de escalonamento hierárquico.",
+            "Dois escalonamentos funcionais em níveis diferentes.",
+            "Tratamento de fraqueza seguido de lições aprendidas."
+        ],
+        answer: 1,
+        explanations: [
+            "A ordem entre competência técnica e autoridade decisória está invertida.",
+            "Acionar o especialista (DBA) é funcional; acionar o diretor por alçada é hierárquico.",
+            "A decisão executiva de parada caracteriza escalonamento hierárquico.",
+            "Há um incidente ativo, não uma simples fraqueza ou encerramento."
+        ]
+    },
+    // 172 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Em um órgão de defesa, um gerente de projeto tenta conceder permissão de leitura em um documento 'Secreto' a um analista de sua equipe, mas o sistema bloqueia a ação automaticamente porque a credencial do analista é apenas 'Confidencial'. Esse comportamento caracteriza:",
+        options: [
+            "Controle de Acesso Discricionário (DAC).",
+            "Controle de Acesso Baseado em Papéis (RBAC).",
+            "Controle de Acesso Mandatório (MAC).",
+            "Controle de Acesso Baseado em Reivindicações (CBAC)."
+        ],
+        answer: 2,
+        explanations: [
+            "No DAC, o proprietário do arquivo teria liberdade para compartilhar.",
+            "RBAC foca em cargos/funções, não na imposição rígida de rótulos hierárquicos.",
+            "No MAC, o sistema impõe rótulos de sigilo sem arbítrio do usuário ou gerente.",
+            "CBAC avalia declarações dinâmicas variadas, não níveis rígidos de classificação."
+        ]
+    },
+    // 173 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Um analista cifra um contrato inteiro utilizando apenas a própria chave privada (criptografia assimétrica) e envia o arquivo por e-mail aberto. O que esse procedimento garante efetivamente?",
+        options: [
+            "Confidencialidade total, pois apenas o destinatário conseguirá abrir.",
+            "Autenticidade de origem, mas nenhuma confidencialidade, pois qualquer pessoa com a chave pública do remetente pode decifrá-lo.",
+            "Disponibilidade e confidencialidade simultâneas.",
+            "Criptografia híbrida com sigilo perfeito."
+        ],
+        answer: 1,
+        explanations: [
+            "Qualquer detentor da chave pública consegue abrir o conteúdo.",
+            "Usar a chave privada prova a origem, mas não protege o sigilo do texto.",
+            "Cifrar não garante disponibilidade nem sigilo nesse formato.",
+            "Criptografia híbrida combina chave simétrica de sessão com troca assimétrica."
+        ]
+    },
+    // 174 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Na auditoria física de um data center, constata-se que há uma eclusa (mantrap) na entrada da sala de servidores e um sistema de supressão por gás inerte sem alarme sonoro ou temporizador de evacuação. Qual falha crítica existe nesse ambiente?",
+        options: [
+            "O gás inerte corrói placas eletrônicas, devendo ser trocado por pó químico.",
+            "A ausência de aviso prévio e temporizador coloca em risco a vida humana pela queda brusca de oxigênio.",
+            "A eclusa impede o funcionamento do ar-condicionado de precisão.",
+            "O mantrap pertence exclusivamente ao anel externo do terreno."
+        ],
+        answer: 1,
+        explanations: [
+            "Pó químico é que corrói eletrônicos; gás inerte preserva o hardware.",
+            "Gases inertes reduzem o oxigênio, exigindo alarme prévio de evacuação.",
+            "Eclusas controlam acesso físico sem prejudicar a climatização.",
+            "Eclusas protegem a entrada da Área Segura, não o perímetro externo."
+        ]
+    },
+    // 175 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Uma rotina executa Backup Completo (Full) no domingo, Diferencial na segunda e na terça, e Incremental na quarta e na quinta. Se o servidor falhar na sexta de manhã, quais mídias são necessárias para restaurar até quinta à noite?",
+        options: [
+            "Full de domingo + Diferencial de terça + Incrementais de quarta e quinta.",
+            "Full de domingo + Incremental de quinta apenas.",
+            "Full de domingo + Diferenciais de segunda e terça + Incrementais de quarta e quinta.",
+            "Apenas o Diferencial de terça e o Incremental de quinta."
+        ],
+        answer: 0,
+        explanations: [
+            "O Diferencial de terça acumula segunda e terça; os incrementais seguintes precisam entrar em sequência.",
+            "Faltariam as alterações acumuladas até quarta-feira.",
+            "O Diferencial de segunda é redundante porque o de terça já o engloba.",
+            "Sem o Full de domingo não há base para a restauração."
+        ]
+    },
+    // 176 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Um IPS configurado com regras excessivamente restritivas bloqueia o tráfego legítimo de pedidos de clientes durante a Black Friday, enquanto um IDS na rede interna deixa passar um ataque inédito (Zero-Day) sem gerar alerta. Esses dois erros são, respectivamente:",
+        options: [
+            "Falso Negativo e Falso Positivo.",
+            "Falso Positivo (afetando disponibilidade) e Falso Negativo (comprometendo segurança).",
+            "Dois Falsos Negativos em camadas distintas.",
+            "Análise de tráfego e preenchimento de tráfego."
+        ],
+        answer: 1,
+        explanations: [
+            "Os conceitos de erro de detecção estão invertidos.",
+            "Bloquear tráfego legítimo é Falso Positivo; não detectar ataque real é Falso Negativo.",
+            "O primeiro caso trata de alarme/bloqueio indevido de tráfego lícito.",
+            "Os termos referem-se à observação de metadados de rede."
+        ]
+    },
+    // 177 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Uma startup terceiriza 100% da sua infraestrutura em nuvem e pretende se certificar na ISO/IEC 27001. O diretor propõe excluir na Declaração de Aplicabilidade (SoA) os controles físicos de data center (Anexo A) e também a Auditoria Interna (Cláusula 9.2), alegando que o provedor já é auditado. O que a norma permite?",
+        options: [
+            "Excluir ambos, desde que justificados formalmente na SoA.",
+            "Excluir os controles físicos aplicáveis apenas a data center próprio no Anexo A (com justificativa), mas jamais excluir a Auditoria Interna da Cláusula 9.2.",
+            "Excluir apenas a Cláusula 9.2, mantendo todos os controles físicos do Anexo A.",
+            "Não excluir nenhum item do Anexo A nem das cláusulas principais."
+        ],
+        answer: 1,
+        explanations: [
+            "Cláusulas 4 a 10 são obrigatórias e não admitem exclusão.",
+            "Exclusões justificadas na SoA valem apenas para o Anexo A; cláusulas 4–10 são mandatórias.",
+            "A regra da norma é exatamente o inverso.",
+            "O Anexo A admite exclusões justificadas conforme o escopo."
+        ]
+    },
+    // 178 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Em uma multinacional com estrutura parcialmente centralizada, quatro decisões são tomadas: (1) aprovar a aceitação do risco residual global; (2) traduzir a estratégia corporativa em estratégia de segurança; (3) atualizar o texto formal da política; (4) garantir adesão às leis locais e segurança física em uma filial. Os responsáveis por (1), (2), (3) e (4) são:",
+        options: [
+            "CISO, Gestão Geral, ISO e LISO.",
+            "Gestão Geral, CISO, Information Security Policy Officer e LISO.",
+            "Gestão Geral, ISO, CISO e Custodiante.",
+            "LISO, CISO, Policy Officer e Auditor Interno."
+        ],
+        answer: 1,
+        explanations: [
+            "A aprovação final do risco residual cabe à Gestão Geral, não ao CISO.",
+            "Reflete a divisão exata entre direção, estratégia de segurança, redação normativa e filial.",
+            "O CISO traduz a estratégia e o Policy Officer mantém o texto da política.",
+            "O LISO atua no escopo local, não na aceitação do risco global."
+        ]
+    },
+    // 179 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Uma empresa contrata um fornecedor certificado na ISO/IEC 27001 para hospedar seu ERP e realiza uma visita de verificação contratual nas instalações dele. Como se classificam, respectivamente, a auditoria que concedeu o certificado ao fornecedor e a auditoria feita pela empresa contratante?",
+        options: [
+            "Auditoria de primeira parte e auditoria de segunda parte.",
+            "Auditoria de terceira parte e auditoria de segunda parte.",
+            "Auditoria de segunda parte e auditoria de terceira parte.",
+            "Auditoria de terceira parte e auditoria de primeira parte."
+        ],
+        answer: 1,
+        explanations: [
+            "Certificação oficial nunca é concedida por auditoria interna (1ª parte).",
+            "Certificadora independente é 3ª parte; cliente avaliando fornecedor é 2ª parte.",
+            "As classificações estão invertidas.",
+            "Auditoria feita pelo cliente no fornecedor é de 2ª parte, não interna."
+        ]
+    },
+    // 180 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Para treinar um modelo estatístico externo, uma empresa substitui o CPF e o nome dos clientes por códigos aleatórios, mantendo em um cofre interno a tabela que permite reverter os códigos caso precise contatar o cliente. Sob o GDPR/LGPD, essa técnica é:",
+        options: [
+            "Anonimização, retirando definitivamente os dados do escopo da lei.",
+            "Pseudonimização, reduzindo riscos mas mantendo os dados dentro do escopo legal de proteção.",
+            "Sanitização criptográfica definitiva equivalente ao Degaussing.",
+            "Transferência integral de responsabilidade para o operador externo."
+        ],
+        answer: 1,
+        explanations: [
+            "Anonimização exige irreversibilidade definitiva.",
+            "Havendo informação adicional que permita reidentificação, trata-se de pseudonimização.",
+            "Degaussing destrói dados em mídias magnéticas, não descaracteriza registros.",
+            "O controlador mantém a responsabilidade legal sobre os dados."
+        ]
     }
 ];
