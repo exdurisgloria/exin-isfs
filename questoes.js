@@ -3911,7 +3911,7 @@ const extraQuestions = [
             "O controlador mantém a responsabilidade legal sobre os dados."
         ]
     },
-    // 181 - GERADA POR IA COM BASE NA EXIN
+  // 181 - GERADA POR IA COM BASE NA EXIN
     {
         domain: "DOM1",
         q: "Uma empresa publica sua tabela oficial de preços e seus dados bancários para pagamento em seu website aberto ao público. Por que essas informações ainda exigem controles rigorosos de segurança mesmo sendo classificadas como públicas?",
@@ -3921,7 +3921,7 @@ const extraQuestions = [
             "Porque toda informação em servidor web deve ser reclassificada como confidencial.",
             "Porque dados públicos dispensam integridade, mas exigem não-repúdio do visitante."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Informações públicas não exigem sigilo de leitura.",
             "Dados públicos ainda precisam de integridade para evitar manipulação maliciosa.",
@@ -3939,7 +3939,7 @@ const extraQuestions = [
             "Classificação da informação e designação de ativos.",
             "Análise de impacto no negócio e análise da informação."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Mapear fluxos não é função primária do gerenciamento.",
             "Análise entende o fluxo; gerenciamento identifica e aproveita o valor.",
@@ -3957,7 +3957,7 @@ const extraQuestions = [
             "O conteúdo bruto analisado isoladamente, sem considerar seu contexto ou uso.",
             "A dependência dos processos operacionais críticos em relação a esses arquivos."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 2,
         explanations: [
             "Custo de reposição compõe diretamente a valoração.",
             "Impacto de vazamento define a criticidade do ativo.",
@@ -3975,7 +3975,7 @@ const extraQuestions = [
             "Deve ser revertido automaticamente pelo administrador do servidor sem aprovação.",
             "Viola a confidencialidade exigida pela norma ISO/IEC 27001."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "A classificação acompanha mudanças no ciclo de vida do ativo.",
             "O valor varia com o tempo e exige revisão pelo proprietário.",
@@ -3993,7 +3993,7 @@ const extraQuestions = [
             "Aplicou corretamente a desmagnetização, faltando apenas o controle lógico.",
             "Protegeu a posse física, comprometendo apenas a disponibilidade."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 0,
         explanations: [
             "Segurança da Informação abrange dados em qualquer meio, inclusive papel.",
             "Documentos físicos integram o inventário de ativos de informação.",
@@ -4011,7 +4011,7 @@ const extraQuestions = [
             "Inviável, pois restam R$ 24.000,00 de risco residual anual.",
             "Viável apenas porque o valor do ativo (R$ 300.000,00) é maior que R$ 90.000,00."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Não se compara custo anual com SLE isolada.",
             "SLE = 60k; ALE = 120k; economia de 80% = 96k/ano > 90k/ano.",
@@ -4029,7 +4029,7 @@ const extraQuestions = [
             "Proibição expressa pela norma ISO/IEC 27001.",
             "Dispensa automática da realização de backups externos."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Acordos recíprocos são opções de baixo custo.",
             "Mudanças de ambiente e crises regionais compartilhadas comprometem a eficácia.",
@@ -4047,7 +4047,7 @@ const extraQuestions = [
             "Eliminar a necessidade de registrar o incidente no Help Desk.",
             "Transformar o incidente em uma fraqueza de segurança."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "A causa raiz ainda precisa ser eliminada para evitar recorrência.",
             "Workarounds priorizam a retomada rápida do serviço durante a crise.",
@@ -4065,7 +4065,7 @@ const extraQuestions = [
             "Controle repressivo e controle compensatório.",
             "Controle preventivo e controle corretivo."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Nenhum dos dois restaura danos pós-incidente.",
             "Placas/câmeras desencorajam e registram; catracas bloqueiam previamente o acesso.",
@@ -4083,7 +4083,7 @@ const extraQuestions = [
             "SLE e ARO.",
             "RTO e RPO."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Risco inerente e secundário descrevem estados de exposição, não limites de decisão.",
             "Apetite define o nível geral aceito; tolerância fixa a margem máxima de desvio.",
@@ -4101,7 +4101,7 @@ const extraQuestions = [
             "Porque o site primário perde permanentemente a validade dos certificados digitais.",
             "Porque a ISO/IEC 27001 proíbe retornar ao site original após um failover."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 0,
         explanations: [
             "Voltar sem sincronizar dados e validar controles introduz riscos de perda e parada.",
             "A operação de retorno cabe à equipe técnica da organização.",
@@ -4119,7 +4119,7 @@ const extraQuestions = [
             "Ambos são equivalentes, pois a CER mede apenas a velocidade de autenticação.",
             "O Modelo Y, pois elimina completamente a ocorrência de Falsa Aceitação."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "CER elevada indica maior taxa conjunta de erros.",
             "Menor CER significa equilíbrio mais preciso com menos falsas aceitações e rejeições.",
@@ -4137,7 +4137,7 @@ const extraQuestions = [
             "Para substituir a criptografia TLS durante o envio da senha pela rede.",
             "Para dispensar a obrigatoriedade de senhas complexas ou MFA."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Funções hash continuam sendo unidirecionais e irreversíveis.",
             "O salt torna cada hash único, inviabilizando consultas em tabelas pré-computadas.",
@@ -4155,7 +4155,7 @@ const extraQuestions = [
             "Criptografa automaticamente os arquivos locais do navegador.",
             "Renova a chave privada do servidor sem intervenção administrativa."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 0,
         explanations: [
             "OCSP oferece validação pontual e atualizada em tempo real.",
             "O OCSP consulta informações mantidas pela CA.",
@@ -4173,7 +4173,7 @@ const extraQuestions = [
             "Unificar Desenvolvimento e Produção, deixando apenas o ambiente de Teste isolado.",
             "Manter a Produção combinada com Aceitação utilizando cópia real dos dados de clientes."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Misturar desenvolvimento e produção expõe o negócio a falhas graves.",
             "A literatura admite agrupar D, T e A em empresas menores, preservando o isolamento da Produção.",
@@ -4191,7 +4191,7 @@ const extraQuestions = [
             "Ambos os extremos afetam apenas o conforto térmico dos operadores.",
             "A umidade controla apenas a validade das fitas de backup armazenadas sobre os racks."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 0,
         explanations: [
             "Baixa umidade gera estática; alta umidade gera condensação e oxidação.",
             "Umidade ambiental não interfere em túneis lógicos VPN.",
@@ -4209,7 +4209,7 @@ const extraQuestions = [
             "Ambas são Operadoras; exige-se apenas um Acordo de Não Divulgação (NDA).",
             "A autoridade fiscalizadora é o Controlador; exige-se uma auditoria de terceira parte."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Quem decide finalidade e meios do tratamento é o Controlador.",
             "A varejista define o tratamento e deve avaliar riscos à privacidade via DPIA.",
@@ -4227,7 +4227,7 @@ const extraQuestions = [
             "Política, Plano de Segurança e Procedimento.",
             "Padrão, Linha de Base e Código de Conduta."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Diretriz é opcional e não fixa mínimo obrigatório.",
             "Baseline define o piso mínimo; Standard exige especificação técnica; Guideline orienta.",
@@ -4245,7 +4245,7 @@ const extraQuestions = [
             "Permitir que o desenvolvedor teste o sistema usando a base real de produção do cliente.",
             "Substituir o contrato por um acordo verbal baseado na certificação ISO 9001."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Ausência de controle e direitos gera dependência e risco jurídico.",
             "Supervisão, direitos sobre o código e verificação/auditoria mitigam riscos de terceirização.",
@@ -4263,7 +4263,7 @@ const extraQuestions = [
             "Transferir a responsabilidade legal integral pelo incidente ao subcontratado desconhecido.",
             "Nomear um funcionário da empresa cliente como CISO dentro do subcontratado."
         ],
-        answer: "<conceptual_placeholder>",
+        answer: 1,
         explanations: [
             "Alterações tecnológicas e novos terceiros impactam o perfil de risco acordado.",
             "Mudanças relevantes exigem nova análise de risco, revisão de SLA e responsabilização na cadeia.",
