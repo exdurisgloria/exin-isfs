@@ -3910,5 +3910,365 @@ const extraQuestions = [
             "Degaussing destrói dados em mídias magnéticas, não descaracteriza registros.",
             "O controlador mantém a responsabilidade legal sobre os dados."
         ]
+    },
+    // 181 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Uma empresa publica sua tabela oficial de preços e seus dados bancários para pagamento em seu website aberto ao público. Por que essas informações ainda exigem controles rigorosos de segurança mesmo sendo classificadas como públicas?",
+        options: [
+            "Porque precisam de criptografia de disco para impedir a leitura por concorrentes.",
+            "Porque a alteração não autorizada desses dados compromete a integridade, gerando fraudes e danos à reputação.",
+            "Porque toda informação em servidor web deve ser reclassificada como confidencial.",
+            "Porque dados públicos dispensam integridade, mas exigem não-repúdio do visitante."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Informações públicas não exigem sigilo de leitura.",
+            "Dados públicos ainda precisam de integridade para evitar manipulação maliciosa.",
+            "Conteúdo aberto ao público mantém classificação pública.",
+            "A principal exigência nesse cenário é a integridade da informação."
+        ]
+    },
+    // 182 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Ao estruturar a governança de dados, um consultor mapeia o trajeto que os pedidos percorrem entre vendas, faturamento e logística; em seguida, define como explorar esses dados para gerar vantagem competitiva. Essas duas atividades correspondem, respectivamente, a:",
+        options: [
+            "Gerenciamento da informação e classificação da informação.",
+            "Análise da informação e gerenciamento da informação.",
+            "Classificação da informação e designação de ativos.",
+            "Análise de impacto no negócio e análise da informação."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Mapear fluxos não é função primária do gerenciamento.",
+            "Análise entende o fluxo; gerenciamento identifica e aproveita o valor.",
+            "Classificação e designação tratam de sensibilidade e rotulagem.",
+            "BIA foca em criticidade e recuperação de processos."
+        ]
+    },
+    // 183 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Para contratar uma apólice de seguro para seu centro de processamento de dados, uma organização precisa estimar o valor de seus arquivos. Qual fator NÃO é determinante para definir o valor desses dados para o negócio?",
+        options: [
+            "O custo de reconstrução ou recriação dos registros perdidos.",
+            "O impacto comercial ou legal caso sejam divulgados indevidamente.",
+            "O conteúdo bruto analisado isoladamente, sem considerar seu contexto ou uso.",
+            "A dependência dos processos operacionais críticos em relação a esses arquivos."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Custo de reposição compõe diretamente a valoração.",
+            "Impacto de vazamento define a criticidade do ativo.",
+            "Dados isolados sem contexto de negócio não expressam valor real.",
+            "Dependência operacional mede o impacto de indisponibilidade."
+        ]
+    },
+    // 184 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um relatório trimestral de resultados foi protegido como 'Altamente Confidencial' antes da publicação oficial na bolsa de valores. Após a divulgação pública obrigatória, manter o mesmo rigor máximo de restrição de acesso sobre esse arquivo:",
+        options: [
+            "É obrigatório, pois a classificação inicial nunca pode ser alterada.",
+            "Gera custos e restrições desproporcionais, devendo o proprietário reavaliar a classificação conforme a mudança de valor no tempo.",
+            "Deve ser revertido automaticamente pelo administrador do servidor sem aprovação.",
+            "Viola a confidencialidade exigida pela norma ISO/IEC 27001."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "A classificação acompanha mudanças no ciclo de vida do ativo.",
+            "O valor varia com o tempo e exige revisão pelo proprietário.",
+            "Apenas o proprietário do ativo pode alterar sua classificação.",
+            "Manter proteção excessiva afeta custo-benefício, não a confidencialidade."
+        ]
+    },
+    // 185 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Uma organização possui controles avançados de firewall e criptografia em todos os servidores, mas descarta rascunhos impressos de contratos estratégicos no lixo comum sem trituração. Essa lacuna evidencia que a empresa:",
+        options: [
+            "Focou apenas na Segurança de TI, negligenciando o escopo amplo da Segurança da Informação.",
+            "Cumpriu integralmente a ISO/IEC 27001, pois papéis não são ativos de informação.",
+            "Aplicou corretamente a desmagnetização, faltando apenas o controle lógico.",
+            "Protegeu a posse física, comprometendo apenas a disponibilidade."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Segurança da Informação abrange dados em qualquer meio, inclusive papel.",
+            "Documentos físicos integram o inventário de ativos de informação.",
+            "Desmagnetização aplica-se somente a mídias magnéticas.",
+            "Descarte inadequado expõe o conteúdo, quebrando a confidencialidade."
+        ]
+    },
+    // 186 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Um servidor de comércio eletrônico avaliado em R$ 300.000,00 sofre uma ameaça com Fator de Exposição de 20% e ARO igual a 2 (duas ocorrências por ano). Uma salvaguarda que custa R$ 90.000,00 anuais reduz o risco em 80%. Qual é o veredito financeiro correto?",
+        options: [
+            "Inviável, pois a SLE de R$ 60.000,00 é menor que o custo anual de R$ 90.000,00.",
+            "Viável, pois a ALE atual é de R$ 120.000,00 e a economia anual (R$ 96.000,00) supera o custo anual (R$ 90.000,00).",
+            "Inviável, pois restam R$ 24.000,00 de risco residual anual.",
+            "Viável apenas porque o valor do ativo (R$ 300.000,00) é maior que R$ 90.000,00."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Não se compara custo anual com SLE isolada.",
+            "SLE = 60k; ALE = 120k; economia de 80% = 96k/ano > 90k/ano.",
+            "Existência de risco residual não inviabiliza controle com saldo positivo.",
+            "A decisão baseia-se na economia anual sobre a ALE, não no valor bruto do ativo."
+        ]
+    },
+    // 187 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Duas empresas de porte semelhante firmam um Acordo Recíproco (Reciprocal Agreement) para ceder espaço e recursos computacionais uma à outra em caso de desastre. Qual é a principal limitação prática dessa estratégia de continuidade?",
+        options: [
+            "Custo mensal superior ao de um Hot Site síncrono dedicado.",
+            "Risco de incompatibilidade técnica ao longo do tempo e indisponibilidade de capacidade caso ambas sofram um desastre regional simultâneo.",
+            "Proibição expressa pela norma ISO/IEC 27001.",
+            "Dispensa automática da realização de backups externos."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Acordos recíprocos são opções de baixo custo.",
+            "Mudanças de ambiente e crises regionais compartilhadas comprometem a eficácia.",
+            "A norma permite acordos de continuidade se adequados ao risco.",
+            "Backups offsite continuam obrigatórios."
+        ]
+    },
+    // 188 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Durante um incidente que paralisou o sistema de faturamento, a equipe aplica uma solução de contorno (workaround) para restabelecer as vendas em 20 minutos, antes mesmo de descobrir a falha estrutural no banco de dados. Qual é o papel correto do workaround?",
+        options: [
+            "Substituir definitivamente a investigação da causa raiz.",
+            "Restaurar temporariamente a operação e reduzir o impacto no negócio enquanto a causa raiz é investigada e corrigida.",
+            "Eliminar a necessidade de registrar o incidente no Help Desk.",
+            "Transformar o incidente em uma fraqueza de segurança."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "A causa raiz ainda precisa ser eliminada para evitar recorrência.",
+            "Workarounds priorizam a retomada rápida do serviço durante a crise.",
+            "Todo incidente deve ser formalmente registrado.",
+            "O incidente já ocorreu e continua classificado como tal."
+        ]
+    },
+    // 189 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Na entrada de um prédio corporativo, a segurança combina câmeras de CFTV visíveis com placas de monitoramento 24h e catracas biométricas com bloqueio físico. Como atuam, respectivamente, o aviso visível de câmeras e a catraca biométrica?",
+        options: [
+            "Controle corretivo e controle detectivo.",
+            "Controle dissuasivo (e detectivo pelo registro) e controle preventivo.",
+            "Controle repressivo e controle compensatório.",
+            "Controle preventivo e controle corretivo."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Nenhum dos dois restaura danos pós-incidente.",
+            "Placas/câmeras desencorajam e registram; catracas bloqueiam previamente o acesso.",
+            "Não atuam contendo dano em curso nem substituindo outro controle.",
+            "A catraca previne a entrada, não corrige danos."
+        ]
+    },
+    // 190 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Ao estabelecer a governança de riscos, o conselho define que a empresa aceita exposição moderada em projetos de inovação, admitindo uma variação máxima de 10% acima desse limite antes de exigir intervenção imediata. Esses dois parâmetros correspondem, respectivamente, a:",
+        options: [
+            "Risco inerente e risco secundário.",
+            "Apetite a risco e tolerância a risco.",
+            "SLE e ARO.",
+            "RTO e RPO."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Risco inerente e secundário descrevem estados de exposição, não limites de decisão.",
+            "Apetite define o nível geral aceito; tolerância fixa a margem máxima de desvio.",
+            "SLE e ARO são variáveis financeiras/estatísticas de perda.",
+            "RTO e RPO são metas de tempo e perda de dados na continuidade."
+        ]
+    },
+    // 191 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Após uma falha no data center principal, o ambiente secundário assumiu a operação automaticamente (failover). Dias depois, com a sede reparada, a equipe inicia o retorno dos sistemas ao site primário (failback). Por que o failback exige planejamento rigoroso?",
+        options: [
+            "Porque o retorno mal coordenado ou sem sincronização prévia pode causar nova indisponibilidade ou perda de transações geradas durante a contingência.",
+            "Porque o failback é executado exclusivamente por seguradoras externas.",
+            "Porque o site primário perde permanentemente a validade dos certificados digitais.",
+            "Porque a ISO/IEC 27001 proíbe retornar ao site original após um failover."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Voltar sem sincronizar dados e validar controles introduz riscos de perda e parada.",
+            "A operação de retorno cabe à equipe técnica da organização.",
+            "Certificados permanecem válidos salvo comprometimento ou expiração.",
+            "Retornar à operação normal faz parte do ciclo completo de recuperação."
+        ]
+    },
+    // 192 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Ao comparar dois leitores biométricos para a Área Segura, o Modelo X apresenta Taxa de Erro Cruzado (CER/EER) de 0,5%, enquanto o Modelo Y apresenta CER de 2,0%. Sob o critério de precisão biométrica, qual modelo é tecnicamente superior?",
+        options: [
+            "O Modelo Y, pois uma CER mais alta indica maior flexibilidade de leitura.",
+            "O Modelo X, pois quanto menor o ponto onde FAR e FRR se igualam, maior é a precisão geral do equipamento.",
+            "Ambos são equivalentes, pois a CER mede apenas a velocidade de autenticação.",
+            "O Modelo Y, pois elimina completamente a ocorrência de Falsa Aceitação."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "CER elevada indica maior taxa conjunta de erros.",
+            "Menor CER significa equilíbrio mais preciso com menos falsas aceitações e rejeições.",
+            "CER avalia precisão de reconhecimento, não latência.",
+            "Nenhum sistema biométrico zera matematicamente a FAR em todas as condições."
+        ]
+    },
+    // 193 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Por que a boa prática de armazenamento seguro de credenciais recomenda combinar um valor aleatório único por usuário (Salt) antes de aplicar a função Hash sobre a senha?",
+        options: [
+            "Para permitir que o administrador recupere a senha original do usuário caso ele a esqueça.",
+            "Para impedir que senhas idênticas gerem o mesmo hash e neutralizar ataques baseados em tabelas pré-calculadas (Rainbow Tables).",
+            "Para substituir a criptografia TLS durante o envio da senha pela rede.",
+            "Para dispensar a obrigatoriedade de senhas complexas ou MFA."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Funções hash continuam sendo unidirecionais e irreversíveis.",
+            "O salt torna cada hash único, inviabilizando consultas em tabelas pré-computadas.",
+            "Salt protege dados armazenados, não o tráfego em trânsito.",
+            "Boas práticas de senha e MFA continuam necessárias."
+        ]
+    },
+    // 194 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Em uma Infraestrutura de Chave Pública (ICP), qual é a principal vantagem operacional de utilizar o protocolo OCSP em comparação ao download tradicional da Lista de Revogação de Certificados (CRL)?",
+        options: [
+            "Permite consultar o status de revogação de um certificado específico em tempo real, evitando baixar listas extensas e potencialmente defasadas.",
+            "Dispensa a existência de uma Autoridade Certificadora (CA).",
+            "Criptografa automaticamente os arquivos locais do navegador.",
+            "Renova a chave privada do servidor sem intervenção administrativa."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "OCSP oferece validação pontual e atualizada em tempo real.",
+            "O OCSP consulta informações mantidas pela CA.",
+            "OCSP verifica validade de certificados, não cifra arquivos locais.",
+            "Renovação de chaves exige procedimento próprio de emissão."
+        ]
+    },
+    // 195 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Uma pequena empresa com orçamento limitado não consegue manter quatro servidores físicos distintos para o modelo DTAP (Desenvolvimento, Teste, Aceitação e Produção). Segundo a literatura oficial da EXIN, qual concessão arquitetônica é aceitável?",
+        options: [
+            "Unificar todos os quatro ambientes em um único servidor para reduzir custos.",
+            "Combinar Desenvolvimento, Teste e Aceitação, mantendo o ambiente de Produção estritamente separado e usando dados fictícios nos testes.",
+            "Unificar Desenvolvimento e Produção, deixando apenas o ambiente de Teste isolado.",
+            "Manter a Produção combinada com Aceitação utilizando cópia real dos dados de clientes."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Misturar desenvolvimento e produção expõe o negócio a falhas graves.",
+            "A literatura admite agrupar D, T e A em empresas menores, preservando o isolamento da Produção.",
+            "Desenvolvedores não devem alterar código diretamente na Produção.",
+            "Dados reais de produção não devem ser expostos em testes."
+        ]
+    },
+    // 196 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Na engenharia ambiental de uma sala de servidores, por que o controle de umidade relativa do ar precisa ser mantido dentro de uma faixa equilibrada, evitando tanto o ar excessivamente seco quanto o excessivamente úmido?",
+        options: [
+            "Ar seco demais favorece descargas eletrostáticas que queimam circuitos; ar úmido demais provoca condensação e corrosão nos componentes.",
+            "Ar seco demais impede o funcionamento de sensores PIR; ar úmido demais bloqueia o sinal de VPN.",
+            "Ambos os extremos afetam apenas o conforto térmico dos operadores.",
+            "A umidade controla apenas a validade das fitas de backup armazenadas sobre os racks."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Baixa umidade gera estática; alta umidade gera condensação e oxidação.",
+            "Umidade ambiental não interfere em túneis lógicos VPN.",
+            "A prioridade do controle ambiental é a preservação do hardware crítico.",
+            "Fitas de backup não devem ficar armazenadas na sala dos servidores."
+        ]
+    },
+    // 197 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Uma empresa varejista decide criar um perfil comportamental automatizado de clientes envolvendo dados pessoais sensíveis em larga escala e contrata uma provedora de nuvem para hospedar o processamento. Sob o GDPR/LGPD, quem atua como Controlador e qual avaliação prévia é exigida antes do início do projeto?",
+        options: [
+            "A provedora de nuvem é o Controlador; exige-se uma Declaração de Aplicabilidade.",
+            "A empresa varejista é o Controlador (e a nuvem, o Operador); exige-se uma Avaliação de Impacto à Proteção de Dados (DPIA/RIPD).",
+            "Ambas são Operadoras; exige-se apenas um Acordo de Não Divulgação (NDA).",
+            "A autoridade fiscalizadora é o Controlador; exige-se uma auditoria de terceira parte."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Quem decide finalidade e meios do tratamento é o Controlador.",
+            "A varejista define o tratamento e deve avaliar riscos à privacidade via DPIA.",
+            "Sempre existe um Controlador responsável pelas decisões de tratamento.",
+            "A autoridade fiscaliza o cumprimento da lei, não controla os dados."
+        ]
+    },
+    // 198 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Na documentação de segurança corporativa, um documento fixa o nível mínimo obrigatório de proteção para qualquer servidor da empresa, outro especifica que toda criptografia de disco deve usar AES-256 e um terceiro sugere boas práticas opcionais para senhas memorizáveis. Esses três documentos são, respectivamente:",
+        options: [
+            "Diretriz, Procedimento e Política.",
+            "Linha de Base (Baseline), Padrão (Standard) e Diretriz (Guideline).",
+            "Política, Plano de Segurança e Procedimento.",
+            "Padrão, Linha de Base e Código de Conduta."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Diretriz é opcional e não fixa mínimo obrigatório.",
+            "Baseline define o piso mínimo; Standard exige especificação técnica; Guideline orienta.",
+            "Política e Plano atuam em camadas estratégicas e de projeto.",
+            "A ordem entre Baseline e Standard foi invertida."
+        ]
+    },
+    // 199 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Ao terceirizar o desenvolvimento de um software estratégico para uma fábrica externa, quais cuidados de governança previstos nos capítulos 14 e 15 da literatura oficial protegem a organização contratante?",
+        options: [
+            "Deixar a propriedade intelectual do código exclusivamente com o fornecedor e dispensar supervisão durante o projeto.",
+            "Supervisionar o desenvolvimento, garantir contratualmente a propriedade intelectual do código-fonte quando possível e poder auditar a segurança do desenvolvedor.",
+            "Permitir que o desenvolvedor teste o sistema usando a base real de produção do cliente.",
+            "Substituir o contrato por um acordo verbal baseado na certificação ISO 9001."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Ausência de controle e direitos gera dependência e risco jurídico.",
+            "Supervisão, direitos sobre o código e verificação/auditoria mitigam riscos de terceirização.",
+            "Dados reais não devem ser cedidos para ambientes de teste.",
+            "Requisitos de segurança precisam ser formalizados em contrato."
+        ]
+    },
+    // 200 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "No meio da vigência de um contrato de gestão de TI, o fornecedor principal migra parte das operações para uma nova ferramenta em nuvem e contrata um subcontratado desconhecido pela empresa cliente. De acordo com a ISO/IEC 27002 (Seção 15.2), qual conduta é exigida?",
+        options: [
+            "Aceitar tacitamente a mudança, pois a gestão interna de ferramentas cabe apenas ao fornecedor.",
+            "Reavaliar os riscos introduzidos, atualizar o SLA e assegurar cláusula em que o fornecedor principal responda pelo cumprimento da política de segurança pelos subcontratados.",
+            "Transferir a responsabilidade legal integral pelo incidente ao subcontratado desconhecido.",
+            "Nomear um funcionário da empresa cliente como CISO dentro do subcontratado."
+        ],
+        answer: "<conceptual_placeholder>",
+        explanations: [
+            "Alterações tecnológicas e novos terceiros impactam o perfil de risco acordado.",
+            "Mudanças relevantes exigem nova análise de risco, revisão de SLA e responsabilização na cadeia.",
+            "A contratante mantém a responsabilidade final perante clientes e reguladores.",
+            "O cliente não nomeia cargos na estrutura interna de fornecedores."
+        ]
     }
 ];
