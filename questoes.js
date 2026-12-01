@@ -4270,5 +4270,365 @@ const extraQuestions = [
             "A contratante mantém a responsabilidade final perante clientes e reguladores.",
             "O cliente não nomeia cargos na estrutura interna de fornecedores."
         ]
+    },
+    // 221 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um sistema de estoque continua online e protegido contra invasões, mas uma falha de sincronização faz com que ele exiba o saldo da semana passada como se fosse o saldo atual, levando o setor comercial a vender itens esgotados. Qual pilar da Tríade CIA foi primariamente comprometido?",
+        options: [
+            "Confidencialidade.",
+            "Integridade.",
+            "Disponibilidade.",
+            "Posse ou controle."
+        ],
+        answer: 1,
+        explanations: [
+            "Não houve divulgação indevida dos dados.",
+            "Dados desatualizados apresentados como atuais violam a exatidão (integridade).",
+            "O sistema permaneceu acessível aos usuários.",
+            "A custódia do banco de dados não foi perdida."
+        ]
+    },
+    // 222 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Um analista extrai um parágrafo de um relatório classificado como 'Confidencial' e o cola dentro de uma apresentação marcada como 'Uso Interno' para enviar a outros departamentos. Qual regra de classificação deve ser aplicada a essa apresentação?",
+        options: [
+            "Mantê-la como 'Uso Interno', pois a maior parte do texto é interna.",
+            "Rebaixá-la para 'Público' após remover o logotipo da empresa.",
+            "Dispensar classificação por se tratar de um documento derivado.",
+            "Elevá-la ao nível 'Confidencial', herdando a classificação do conteúdo mais sensível incorporado."
+        ],
+        answer: 3,
+        explanations: [
+            "O trecho sigiloso continuaria exposto sob regras insuficientes.",
+            "Remover identidade visual não elimina a sensibilidade do conteúdo.",
+            "Cópias e extratos também exigem classificação e rotulagem.",
+            "Documentos derivados assumem o nível do componente mais restrito."
+        ]
+    },
+    // 223 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Em um portal de compras corporativas, um gerente aprova um pedido usando sua chave privada em uma assinatura digital válida e, semanas depois, alega que outra pessoa realizou a operação. Qual propriedade de segurança impede que ele negue validamente a autoria da aprovação?",
+        options: [
+            "Disponibilidade.",
+            "Utilidade.",
+            "Não-repúdio (irretratabilidade).",
+            "Posse física."
+        ],
+        answer: 2,
+        explanations: [
+            "Disponibilidade garante acesso contínuo ao portal.",
+            "Utilidade refere-se ao formato interpretável do registro.",
+            "Não-repúdio comprova a autoria e impede negação posterior.",
+            "Posse física trata da detenção material de mídias."
+        ]
+    },
+    // 224 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Na gestão de ativos de informação, qual é a distinção correta entre o papel do 'Proprietário do Ativo' e o do 'Usuário Final'?",
+        options: [
+            "O Usuário Final define a classificação; o Proprietário apenas consulta os dados.",
+            "O Proprietário define classificação e requisitos de acesso; o Usuário Final segue as regras de manuseio ao utilizar o ativo.",
+            "Ambos compartilham a autoridade para alterar rótulos de sigilo.",
+            "O Usuário Final responde pelas auditorias externas no lugar do Proprietário."
+        ],
+        answer: 1,
+        explanations: [
+            "Usuários finais não têm autoridade para classificar ativos corporativos.",
+            "Separa corretamente a governança do ativo do seu uso cotidiano.",
+            "Somente o proprietário pode revisar ou alterar a classificação.",
+            "A responsabilização pelo ativo permanece com o proprietário."
+        ]
+    },
+    // 225 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM1",
+        q: "Uma empresa mantém notas fiscais eletrônicas por cinco anos por obrigação tributária e, após esse prazo, elimina os arquivos com sanitização segura. Esse procedimento equilibra corretamente quais exigências do ciclo de vida da informação?",
+        options: [
+            "Retenção legal obrigatória e descarte seguro para evitar exposição residual.",
+            "Anonimização imediata na coleta e criptografia assimétrica.",
+            "Disponibilidade contínua e eliminação da classificação.",
+            "Segregação de ambientes e controle de acesso discricionário."
+        ],
+        answer: 0,
+        explanations: [
+            "Atende ao prazo legal e reduz riscos de guarda desnecessária.",
+            "Notas fiscais exigem identificação legal durante o prazo fiscal.",
+            "Retenção controlada não elimina a classificação dos documentos.",
+            "Não se trata de ambientes DTAP nem de modelo DAC."
+        ]
+    },
+    // 226 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Um ativo de R$ 800.000,00 está exposto a uma ameaça com Fator de Exposição de 25% e ARO de 0,5. Um controle anual de R$ 75.000,00 reduz o risco em 70%. Qual avaliação de custo-benefício está correta?",
+        options: [
+            "Viável, pois a SLE de R$ 200.000,00 supera o custo do controle.",
+            "Viável, pois a ALE atual de R$ 100.000,00 é superior a R$ 75.000,00.",
+            "Inviável isoladamente, pois a economia anual (R$ 70.000,00) é menor que o custo anual (R$ 75.000,00).",
+            "Inviável, pois o controle não altera a SLE."
+        ],
+        answer: 2,
+        explanations: [
+            "Não se compara custo anual diretamente com a SLE.",
+            "É necessário aplicar a eficácia de 70% sobre a ALE.",
+            "SLE = 200k; ALE = 100k; economia de 70% = 70k/ano, inferior ao custo de 75k/ano.",
+            "O critério financeiro compara economia anual sobre a ALE com o custo."
+        ]
+    },
+    // 227 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Antes de instalar controles, um servidor apresenta risco alto (Nível A). Após aplicar MFA e firewall, o risco cai para nível baixo aceito pela diretoria (Nível B). Contudo, a complexidade do novo token faz usuários compartilharem sessões abertas (Nível C). Os níveis A, B e C representam, respectivamente:",
+        options: [
+            "Risco residual, risco inerente e risco secundário.",
+            "Risco secundário, risco aceito e risco transferido.",
+            "Vulnerabilidade, impacto e ameaça.",
+            "Risco inerente, risco residual e risco secundário."
+        ],
+        answer: 3,
+        explanations: [
+            "A ordem entre inerente e residual está invertida.",
+            "Não há transferência de risco nesse cenário.",
+            "Os três níveis descrevem estados do risco, não seus componentes.",
+            "Antes dos controles = inerente; após controles = residual; efeito colateral = secundário."
+        ]
+    },
+    // 228 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Em um incidente de ransomware, a organização: (1) utiliza filtro de e-mail para barrar anexos maliciosos; (2) gera alerta no SIEM ao notar criptografia em massa; (3) isola imediatamente a estação da rede; e (4) restaura os arquivos via backup offsite. Essas ações exemplificam, respectivamente, controles:",
+        options: [
+            "Preventivo, detectivo, repressivo e corretivo.",
+            "Dissuasivo, preventivo, corretivo e repressivo.",
+            "Preventivo, repressivo, detectivo e compensatório.",
+            "Detectivo, preventivo, corretivo e de transferência."
+        ],
+        answer: 0,
+        explanations: [
+            "Barrar = preventivo; alertar = detectivo; isolar = repressivo; restaurar = corretivo.",
+            "Filtro técnico previne e alerta detecta, sem caráter apenas dissuasivo.",
+            "Isolar limita o dano em curso (repressivo), não detecta.",
+            "Restaurar backup é ação corretiva, não transferência."
+        ]
+    },
+    // 229 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Após um desastre predial, o plano que orienta a equipe de negócios a realocar atendentes e manter o faturamento operando em filiais e o plano que guia a TI na reconstrução dos servidores e restauração dos bancos de dados são, respectivamente:",
+        options: [
+            "DRP e BIA.",
+            "BCP e DRP.",
+            "BIA e SLA.",
+            "DRP e BCP."
+        ],
+        answer: 1,
+        explanations: [
+            "A BIA é análise prévia de impacto, não plano operacional de restauração.",
+            "BCP mantém o negócio funcionando; DRP foca na recuperação técnica de TI.",
+            "SLA rege contratos com fornecedores.",
+            "Os escopos de negócio e TI foram invertidos."
+        ]
+    },
+    // 230 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Qual característica permite diferenciar com precisão um Vírus clássico de um Worm em uma investigação de incidente?",
+        options: [
+            "O Worm depende de e-mails com anexo executável; o Vírus propaga-se sem intervenção humana.",
+            "O Vírus atua apenas em smartphones; o Worm atua apenas em servidores Linux.",
+            "O Vírus exige um arquivo hospedeiro e ação do usuário para se propagar; o Worm replica-se autonomamente pela rede explorando vulnerabilidades.",
+            "Ambos se disfarçam de aplicativos úteis sem realizar autorreplicação."
+        ],
+        answer: 2,
+        explanations: [
+            "As características de propagação foram invertidas.",
+            "Ambos podem afetar diferentes plataformas.",
+            "Define corretamente a dependência de hospedeiro versus propagação autônoma.",
+            "Disfarçar-se sem se replicar caracteriza o Trojan."
+        ]
+    },
+    // 231 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM2",
+        q: "Um invasor acompanha de perto um funcionário carregando caixas na portaria para passar pela porta eletrônica antes que ela trave e, já no escritório, observa por cima do ombro a senha digitada por outro colaborador. Essas duas técnicas de engenharia social são, respectivamente:",
+        options: [
+            "Baiting e Vishing.",
+            "Tailgating e Shoulder Surfing.",
+            "Dumpster Diving e Smishing.",
+            "Quid pro quo e Phishing."
+        ],
+        answer: 1,
+        explanations: [
+            "Baiting usa iscas e Vishing ocorre por telefone.",
+            "Pegar carona na porta é Tailgating; observar a digitação é Shoulder Surfing.",
+            "Dumpster Diving vasculha lixo e Smishing usa SMS.",
+            "Ambos envolvem engano remoto ou oferta de favor."
+        ]
+    },
+    // 232 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Para distribuir um instalador de software publicamente e permitir que qualquer usuário verifique se o arquivo baixado não foi adulterado, sem precisar ocultar o conteúdo do instalador, qual mecanismo criptográfico é mais adequado?",
+        options: [
+            "Criptografia simétrica com chave secreta única.",
+            "Preenchimento de tráfego (Traffic Padding).",
+            "Esteganografia em arquivo de imagem.",
+            "Função Hash (resumo criptográfico) publicada em canal confiável."
+        ],
+        answer: 3,
+        explanations: [
+            "Criptografia simétrica foca em confidencialidade e exige compartilhar chave secreta.",
+            "Traffic Padding mascara padrões de tráfego em rede.",
+            "Esteganografia oculta a existência de uma mensagem.",
+            "Hashes verificam integridade de forma rápida sem cifrar o conteúdo."
+        ]
+    },
+    // 233 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Na defesa física em profundidade, posicionar cercas iluminadas com cancelas e instalar uma eclusa (mantrap) com biometria na entrada do data center correspondem, respectivamente, a medidas aplicadas em quais anéis de proteção?",
+        options: [
+            "Prédio e Espaço de Trabalho.",
+            "Anel Externo e Área Segura.",
+            "Área Intermediária e Área Segura.",
+            "Anel Externo e Prédio."
+        ],
+        answer: 1,
+        explanations: [
+            "Cercas e cancelas ficam antes da estrutura do prédio.",
+            "Perímetro do terreno = Anel Externo; entrada do data center = Área Segura.",
+            "Não existe 'Área Intermediária' nos 4 anéis da EXIN.",
+            "Eclusas biométricas de data center pertencem à Área Segura."
+        ]
+    },
+    // 234 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Em um sistema financeiro, o analista recebe acesso apenas às telas de lançamento de faturas (sem acesso à folha de pagamento), não podendo aprovar os próprios lançamentos, e suas permissões são revalidadas a cada seis meses pelo gestor. Estão aplicados, respectivamente:",
+        options: [
+            "Menor privilégio, segregação de funções e revisão periódica de acessos.",
+            "DAC, autenticação multifator e SSO.",
+            "Privilege creep, MAC e accounting.",
+            "Need-to-know, CBAC e controle corretivo."
+        ],
+        answer: 0,
+        explanations: [
+            "Acesso mínimo, divisão de aprovação e revalidação semestral correspondem aos três controles.",
+            "Não descreve compartilhamento livre nem login único.",
+            "Privilege creep é uma falha, não um controle aplicado.",
+            "Não há referência a reivindicações dinâmicas (CBAC) nem reparo pós-dano."
+        ]
+    },
+    // 235 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Qual combinação associa corretamente cada ferramenta de segurança técnica à sua função primária na arquitetura corporativa?",
+        options: [
+            "WAF bloqueia saída de arquivos por USB; DLP filtra ataques SQL Injection em HTTP.",
+            "NAT substitui o firewall de aplicação; SIEM bloqueia ataques em linha como um IPS.",
+            "WAF filtra ataques na camada de aplicação web (como SQL Injection e XSS); DLP monitora e bloqueia a saída não autorizada de dados sensíveis.",
+            "DLP realiza tradução de endereços IP; WAF sincroniza relógios via NTP."
+        ],
+        answer: 2,
+        explanations: [
+            "As funções de WAF e DLP foram invertidas.",
+            "NAT apenas traduz IPs e SIEM correlaciona logs sem substituir IPS.",
+            "Associa corretamente proteção web (WAF) e prevenção de vazamento (DLP).",
+            "Tradução de IP é NAT e sincronização de tempo é NTP."
+        ]
+    },
+    // 236 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM3",
+        q: "Uma organização executa rigorosamente a rotação de mídias Avô-Pai-Filho (GFS) enviando cópias para um cofre externo, mas nunca realizou testes práticos de restauração. Qual risco permanece sem mitigação?",
+        options: [
+            "As mídias podem estar corrompidas ou o procedimento pode falhar na crise, inviabilizando o cumprimento do RTO.",
+            "Os dados em produção perdem automaticamente a criptografia.",
+            "A falta de teste invalida o protocolo NTP dos servidores.",
+            "O backup offsite deixa de proteger contra incêndio físico no prédio."
+        ],
+        answer: 0,
+        explanations: [
+            "Backup não testado não garante integridade nem recuperação dentro do tempo esperado.",
+            "Testes de restauração não alteram a cifragem do ambiente ativo.",
+            "NTP opera de forma independente da rotina de backup.",
+            "O isolamento geográfico continua protegendo contra incêndio local."
+        ]
+    },
+    // 237 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Ao revisar a Declaração de Aplicabilidade (SoA) de um SGSI em certificação ISO/IEC 27001, qual informação é obrigatória para cada controle listado no Anexo A?",
+        options: [
+            "Apenas os controles implementados, omitindo os excluídos para simplificar o documento.",
+            "O valor financeiro exato de compra de cada licença de software utilizada.",
+            "A lista nominal de senhas dos administradores responsáveis por cada controle.",
+            "A indicação de inclusão ou exclusão, a justificativa correspondente e o status de implementação dos controles incluídos."
+        ],
+        answer: 3,
+        explanations: [
+            "Controles excluídos também precisam constar com justificativa formal.",
+            "Orçamentos detalhados não são requisito obrigatório da SoA.",
+            "Credenciais jamais constam em documentação de governança.",
+            "A SoA documenta seleção, justificativa e estado de implementação."
+        ]
+    },
+    // 238 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "No ciclo PDCA da ISO/IEC 27001, em qual fase a organização executa o monitoramento e medição de desempenho, a auditoria interna e a análise crítica pela direção?",
+        options: [
+            "Plan (Planejar).",
+            "Do (Fazer).",
+            "Check (Verificar).",
+            "Act (Agir)."
+        ],
+        answer: 2,
+        explanations: [
+            "Plan trata de escopo, política, riscos e SoA.",
+            "Do trata da operação e execução do plano de tratamento.",
+            "Check concentra avaliação de desempenho, auditoria interna e análise crítica.",
+            "Act concentra ações corretivas e melhoria contínua."
+        ]
+    },
+    // 239 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Uma organização avalia dois certificados independentes apresentados por um fornecedor de TI: ISO/IEC 27001 e ISO 9001. O que cada certificação atesta, respectivamente?",
+        options: [
+            "Qualidade de processos e segurança da informação.",
+            "Segurança da informação (SGSI) e sistema de gestão da qualidade.",
+            "Conformidade obrigatória com o GDPR e continuidade de negócios.",
+            "Auditoria financeira SOX e segurança de cartões PCI-DSS."
+        ],
+        answer: 1,
+        explanations: [
+            "Os escopos das duas normas foram invertidos.",
+            "ISO 27001 certifica o SGSI; ISO 9001 certifica gestão da qualidade.",
+            "Nenhuma das duas concede conformidade legal automática com o GDPR.",
+            "SOX e PCI-DSS são frameworks distintos das normas ISO citadas."
+        ]
+    },
+    // 240 - GERADA POR IA COM BASE NA EXIN
+    {
+        domain: "DOM4",
+        q: "Quando um funcionário com acesso privilegiado pede demissão, qual conjunto de controles de segurança de recursos humanos da ISO/IEC 27002 deve ser acionado no desligamento?",
+        options: [
+            "Revogar imediatamente acessos físicos e lógicos, recolher ativos corporativos e reforçar a continuidade das obrigações de confidencialidade (NDA).",
+            "Manter o acesso por trinta dias para passagem de bastão e cancelar o NDA.",
+            "Realizar apenas um novo certificado de boa índole sem alterar senhas.",
+            "Transferir as credenciais do ex-funcionário diretamente para o substituto."
+        ],
+        answer: 0,
+        explanations: [
+            "Desligamento seguro exige revogação imediata, devolução de ativos e sigilo contínuo.",
+            "Acessos ativos pós-desligamento criam alto risco e o NDA permanece vigente.",
+            "Verificação de antecedentes ocorre na pré-contratação, não na demissão.",
+            "Credenciais são individuais e intransferíveis para preservar a responsabilização."
+        ]
     }
 ];
